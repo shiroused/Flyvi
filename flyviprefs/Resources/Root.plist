@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>title</key>
+	<string>Flyvi</string>
+	<key>stringsTable</key>
+	<string>Root</string>
+	<key>items</key>
+	<array>
+
+		<!-- Master switch -->
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Home button gestures, battery temperature in the status bar and automatic Low Power Mode in one tweak.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Enable Flyvi</string>
+			<key>key</key>
+			<string>enabled</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.flyvi.tweak</string>
+			<key>PostNotification</key>
+			<string>com.flyvi.tweak/prefsChanged</string>
+		</dict>
+
+		<!-- Home button -->
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Home button</string>
+			<key>footerText</key>
+			<string>Triple press replaces the Accessibility Shortcut, long press replaces Siri, double press replaces the app switcher. Choose “Default” to keep the stock behavior.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkListCell</string>
+			<key>detail</key>
+			<string>PSListItemsController</string>
+			<key>label</key>
+			<string>Triple press</string>
+			<key>key</key>
+			<string>gestureTriple</string>
+			<key>default</key>
+			<string>flashlight</string>
+			<key>defaults</key>
+			<string>com.flyvi.tweak</string>
+			<key>validValues</key>
+			<array>
+				<string>default</string>
+				<string>flashlight</string>
+				<string>screenshot</string>
+				<string>lock</string>
+				<string>respring</string>
+				<string>lowpower</string>
+				<string>app</string>
+			</array>
+			<key>validTitles</key>
+			<array>
+				<string>Default</string>
+				<string>Flashlight</string>
+				<string>Screenshot</string>
+				<string>Lock device</string>
+				<string>Respring</string>
+				<string>Low Power Mode</string>
+				<string>Open app</string>
+			</array>
+			<key>PostNotification</key>
+			<string>com.flyvi.tweak/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSEditTextCell</string>
+			<key>label</key>
+			<string>App for triple press</string>
+			<key>placeholder</key>
+			<string>com.apple.camera</string>
+			<key>key</key>
+			<string>bundleTriple</string>
+			<key>defaults</key>
+			<string>com.flyvi.tweak</string>
+			<key>autoCapitalizationType</key>
+			<string>None</string>
+			<key>autoCorrectionType</key>
+			<string>No</string>
+			<key>PostNotification</key>
+			<string>com.flyvi.tweak/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkListCell</string>
+			<key>detail</key>
+			<string>PSListItemsController</string>
+			<key>label</key>
+			<string>Long press</string>
+			<key>key</key>
+			<string>gestureLong</string>
+			<key>default</key>
+			<string>default</string>
+			<key>defaults</key>
+			<string>com.flyvi.tweak</string>
+			<key>validValues</key>
+			<array>
+				<string>default</string>
+				<string>flashlight</string>
+				<string>screenshot</string>
+				<string>lock</string>
+				<string>respring</string>
+				<string>lowpower</string>
+				<string>app</string>
+			</array>
+			<key>validTitles</key>
+			<array>
+				<string>Default</string>
+				<string>Flashlight</string>
+				<string>Screenshot</string>
+				<string>Lock device</string>
+				<string>Respring</string>
+				<string>Low Power Mode</string>
+				<string>Open app</string>
+			</array>
+			<key>PostNotification</key>
+			<string>com.flyvi.tweak/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSEditTextCell</string>
+			<key>label</key>
+			<string>App for long press</string>
+			<key>placeholder</key>
+			<string>com.apple.camera</string>
+			<key>key</key>
+			<string>bundleLong</string>
+			<key>defaults</key>
+			<string>com.flyvi.tweak</string>
+			<key>autoCapitalizationType</key>
+			<string>None</string>
+			<key>autoCorrectionType</key>
+			<string>No</string>
+			<key>PostNotification</key>
+			<string>com.flyvi.tweak/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkListCell</string>
+			<key>detail</key>
+			<string>PSListItemsController</string>
+			<key>label</key>
+			<string>Double press</string>
+			<key>key</key>
+			<string>gestureDouble</string>
+			<key>default</key>
+			<string>default</string>
+			<key>defaults</key>
+			<string>com.flyvi.tweak</string>
+			<key>validValues</key>
+			<array>
+				<string>default</string>
+				<string>flashlight</string>
+				<string>screenshot</string>
+				<string>lock</string>
+				<string>respring</string>
+				<string>lowpower</string>
+				<string>app</string>
+			</array>
+			<key>validTitles</key>
+			<array>
+				<string>Default</string>
+				<string>Flashlight</string>
+				<string>Screenshot</string>
+				<string>Lock device</string>
+				<string>Respring</string>
+				<string>Low Power Mode</string>
+				<string>Open app</string>
+			</array>
+			<key>PostNotification</key>
+			<string>com.flyvi.tweak/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSEditTextCell</string>
+			<key>label</key>
+			<string>App for double press</string>
+			<key>placeholder</key>
+			<string>com.apple.camera</string>
+			<key>key</key>
+			<string>bundleDouble</string>
+			<key>defaults</key>
+			<string>com.flyvi.tweak</string>
+			<key>autoCapitalizationType</key>
+			<string>None</string>
+			<key>autoCorrectionType</key>
+			<string>No</string>
+			<key>PostNotification</key>
+			<string>com.flyvi.tweak/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Haptic feedback</string>
+			<key>key</key>
+			<string>haptic</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.flyvi.tweak</string>
+			<key>PostNotification</key>
+			<string>com.flyvi.tweak/prefsChanged</string>
+		</dict>
+
+		<!-- Temperature -->
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Status bar temperature</string>
+			<key>footerText</key>
+			<string>Shows the battery temperature. To show it next to the battery percentage, turn on Settings → Battery → Battery Percentage.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Show temperature</string>
+			<key>key</key>
+			<string>tempEnabled</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.flyvi.tweak</string>
+			<key>PostNotification</key>
+			<string>com.flyvi.tweak/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkListCell</string>
+			<key>detail</key>
+			<string>PSListItemsController</string>
+			<key>label</key>
+			<string>Placement</string>
+			<key>key</key>
+			<string>tempPlacement</string>
+			<key>default</key>
+			<integer>0</integer>
+			<key>defaults</key>
+			<string>com.flyvi.tweak</string>
+			<key>validValues</key>
+			<array>
+				<integer>0</integer>
+				<integer>1</integer>
+			</array>
+			<key>validTitles</key>
+			<array>
+				<string>Next to battery %</string>
+				<string>Next to clock</string>
+			</array>
+			<key>PostNotification</key>
+			<string>com.flyvi.tweak/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Fahrenheit</string>
+			<key>key</key>
+			<string>tempFahrenheit</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.flyvi.tweak</string>
+			<key>PostNotification</key>
+			<string>com.flyvi.tweak/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Show unit letter</string>
+			<key>key</key>
+			<string>tempShowUnit</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.flyvi.tweak</string>
+			<key>PostNotification</key>
+			<string>com.flyvi.tweak/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Show decimal</string>
+			<key>key</key>
+			<string>tempDecimal</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.flyvi.tweak</string>
+			<key>PostNotification</key>
+			<string>com.flyvi.tweak/prefsChanged</string>
+		</dict>
+
+		<!-- Low Power Mode -->
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Auto Low Power Mode</string>
+			<key>footerText</key>
+			<string>Turns Low Power Mode on once when the battery drops to the chosen level. If you switch it off by hand, Flyvi will not turn it on again until the next discharge.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Enable automatically</string>
+			<key>key</key>
+			<string>lpmEnabled</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.flyvi.tweak</string>
+			<key>PostNotification</key>
+			<string>com.flyvi.tweak/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkListCell</string>
+			<key>detail</key>
+			<string>PSListItemsController</string>
+			<key>label</key>
+			<string>Battery level</string>
+			<key>key</key>
+			<string>lpmThreshold</string>
+			<key>default</key>
+			<integer>30</integer>
+			<key>defaults</key>
+			<string>com.flyvi.tweak</string>
+			<key>validValues</key>
+			<array>
+				<integer>10</integer>
+				<integer>15</integer>
+				<integer>20</integer>
+				<integer>25</integer>
+				<integer>30</integer>
+				<integer>35</integer>
+				<integer>40</integer>
+				<integer>50</integer>
+			</array>
+			<key>validTitles</key>
+			<array>
+				<string>10%</string>
+				<string>15%</string>
+				<string>20%</string>
+				<string>25%</string>
+				<string>30%</string>
+				<string>35%</string>
+				<string>40%</string>
+				<string>50%</string>
+			</array>
+			<key>PostNotification</key>
+			<string>com.flyvi.tweak/prefsChanged</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>label</key>
+			<string>Turn off when charging</string>
+			<key>key</key>
+			<string>lpmOffOnCharge</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.flyvi.tweak</string>
+			<key>PostNotification</key>
+			<string>com.flyvi.tweak/prefsChanged</string>
+		</dict>
+
+		<!-- Respring -->
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Respring</string>
+			<key>action</key>
+			<string>respring</string>
+		</dict>
+
+	</array>
+</dict>
+</plist>

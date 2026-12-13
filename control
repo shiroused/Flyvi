@@ -1,0 +1,10 @@
+Package: com.flyvi.tweak
+Name: Flyvi
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: All-in-one hub: Home button gestures, battery temperature in the status bar and automatic Low Power Mode.
+Maintainer: Flyvi
+Author: Flyvi
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Icon: file:///var/jb/Library/PreferenceBundles/FlyviPrefs.bundle/icon@3x.png
